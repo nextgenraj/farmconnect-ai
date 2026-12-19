@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Fresh Vegetables Illustration">
+  <defs>
+    <linearGradient id="bg-veg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f0fdf4" />
+      <stop offset="100%" stop-color="#dcfce7" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="260" rx="20" fill="url(#bg-veg)" />
+  <ellipse cx="165" cy="145" rx="46" ry="58" transform="rotate(-18 165 145)" fill="#16a34a" />
+  <ellipse cx="220" cy="140" rx="42" ry="54" transform="rotate(14 220 140)" fill="#22c55e" />
+  <ellipse cx="195" cy="158" rx="38" ry="48" fill="#15803d" />
+  <path d="M195 112 L195 196" stroke="#86efac" stroke-width="4" stroke-linecap="round" />
+  <path d="M195 140 L176 126 M195 156 L214 142" stroke="#86efac" stroke-width="3" stroke-linecap="round" />
+</svg>
